@@ -24,6 +24,19 @@ and uses it for a practical **signature-based claim**: a trusted backend signs a
 
 - 📘 Theory notes and a line-by-line code walkthrough (Roman Urdu): [NOTES.md](NOTES.md)
 
+
+<!-- sepolia-deployment:start -->
+
+## Sepolia Testnet Deployment (verified on Etherscan)
+
+Deployed with Foundry (`forge script ... --broadcast --verify`) by `0xE4A1B4F4b145eaaE81AAf90211e35A60c1A1d7D4`. Chain ID 11155111.
+
+| Script | Contract | Address (verified source) | Tx |
+|---|---|---|---|
+| `DeployEIP191Verifier.s.sol` | EIP191Verifier | [`0x1da8b8f28d8571e36806032637828e29e5858839`](https://sepolia.etherscan.io/address/0x1da8b8f28d8571e36806032637828e29e5858839#code) | [`0x42052e5f…`](https://sepolia.etherscan.io/tx/0x42052e5f0408960d092b12c07c37a598aa04bf3662c7e871f1f3ee8a68b65853) |
+
+<!-- sepolia-deployment:end -->
+
 ---
 
 ## 1. Project structure
